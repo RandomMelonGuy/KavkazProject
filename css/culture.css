@@ -1,0 +1,328 @@
+.culture-title{
+    text-align: center;
+    font-size: 3rem;
+    color: #FFD700;
+    margin: 40px;
+}
+
+.crafts-grid, .instruments-grid {
+    padding: 40px 0;
+}
+
+.section-title{
+    text-align: center;
+    margin: 40px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.craft-card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.craft-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(255,215,0,0.2);
+}
+
+.craft-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.craft-card h3 {
+    color: #FFD700;
+    padding: 15px 15px 5px;
+    font-size: 1.4rem;
+}
+
+.container{
+    padding: 10px;
+}
+
+.craft-card p {
+    padding: 0 15px 20px;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .arch-grid{
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+}
+
+.costume-block{
+    width: 70%;
+    height: 90vh;
+    margin: auto;
+    border-radius: 10px;
+    background-color: #1a1a1a;
+    border: 1px solid #FFD700;
+    margin-bottom: 5vh;
+}
+
+.left-text{
+    float: left;
+    width: 50%;
+    height: 100%;
+    font-size: 2rem;
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.img-holder{
+    width: 50%;
+    height: 100%;
+    float: right;
+}
+
+.img{
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+p{
+    margin-bottom: 25px;
+}
+
+.arch-grid{
+    width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: auto;
+}
+
+.arch-img{
+    background-size: contain;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.arch-el{
+    position: relative;
+}
+
+.arch-desc{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: #1a1a1a83;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.arch-el:hover .arch-desc{
+    visibility: visible;
+    background-image: none;
+    opacity: 1;
+}
+
+@media (max-width: 900px) {
+    .culture-title {
+        font-size: 2.5rem;
+        margin: 30px;
+    }
+    
+    .section-title {
+        margin: 30px;
+        font-size: 2rem;
+    }
+    
+    .costume-block {
+        width: 85%;
+        height: auto;
+        min-height: 70vh;
+    }
+    
+    .left-text {
+        font-size: 1.6rem;
+        padding: 30px;
+    }
+    
+    .arch-grid {
+        width: 90%;
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 700px) {
+    .culture-title {
+        font-size: 2.2rem;
+        margin: 25px;
+    }
+    
+    .costume-block {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    
+    .left-text {
+        width: 100%;
+        height: auto;
+        float: none;
+        font-size: 1.4rem;
+        padding: 25px;
+        order: 1; 
+    }
+    
+    .img-holder {
+        width: 100%;
+        height: 300px;
+        float: none;
+        order: 0; 
+    }
+    
+    .img {
+        object-fit: cover; 
+    }
+    
+    .arch-grid {
+        grid-template-columns: 1fr; 
+        width: 95%;
+    }
+    
+    .arch-img {
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .arch-desc {
+        opacity: 1;
+        background-color: #1a1a1a;
+        padding: 10px;
+        position: relative; 
+        bottom: auto;
+    }
+    
+    .arch-el:hover .arch-desc {
+        opacity: 1; 
+    }
+}
+
+@media (max-width: 500px) {
+    .culture-title {
+        font-size: 1.8rem;
+        margin: 20px;
+    }
+    
+    .section-title {
+        margin: 20px;
+        font-size: 1.6rem;
+    }
+    
+    .grid-4 {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .craft-card h3 {
+        font-size: 1.3rem;
+        padding: 12px 12px 5px;
+    }
+    
+    .craft-card p {
+        font-size: 0.95rem;
+        padding: 0 12px 15px;
+    }
+    
+    .craft-img {
+        height: 180px;
+    }
+    
+
+    .costume-block {
+        width: 95%;
+    }
+    
+    .left-text {
+        font-size: 1.2rem;
+        padding: 20px;
+    }
+    
+    .left-text p {
+        margin-bottom: 15px;
+    }
+    
+    .img-holder {
+        height: 250px;
+    }
+    
+    .arch-grid {
+        width: 98%;
+        gap: 10px;
+    }
+    
+    .arch-img {
+        height: 200px;
+    }
+    
+    .arch-desc {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+}
+
+
+@media (max-width: 375px) {
+    .culture-title {
+        font-size: 1.5rem;
+        margin: 15px;
+    }
+    
+    .craft-img {
+        height: 150px;
+    }
+    
+    .craft-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .craft-card p {
+        font-size: 0.85rem;
+    }
+    
+    .left-text {
+        font-size: 1rem;
+        padding: 15px;
+    }
+    
+    .img-holder {
+        height: 200px;
+    }
+    
+    .arch-img {
+        height: 180px;
+    }
+}

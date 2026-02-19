@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.popup-holder{
+    width: 500px;
+    height: 400px;
+}
+
+.popup-img{
+    width: 100%;
+    height: 90%;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.leaflet-popup-content-wrapper {
+    max-width: none !important; 
+}
+
+.leaflet-popup-content {
+    width: auto !important;
+    margin: 10px; 
+}
+
+.popup-desc{
+    text-align: center;
+    margin: 5px;
+}
